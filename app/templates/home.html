@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Personal Blog - Home</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header class="top-bar">
+    <h1>🌟 PERSONAL BLOG -</h1>
+    <div class="user-actions">
+        👋 Welcome, John Doe!
+        <a href="#">Logout</a>
+        <a href="#">New Post</a>
+        <a href="#">Profile</a>
+    </div>
+</header>
+
+<section class="search-section">
+    <input type="text" placeholder="🔍 Search posts...">
+    <button>Search</button>
+</section>
+
+<section class="posts">
+    <h2>📝 RECENT BLOG POSTS</h2>
+
+    <div class="post-card">
+        <h3>🎯 Getting Started with Flask Web Development</h3>
+        <p class="meta">Published: January 25, 2024 | Author: John Doe | Category: Web Development</p>
+        <p>In this comprehensive guide, we'll explore how to build your first Flask application...</p>
+        <p class="stats">📊 Views: 1,245 | Comments: 12 | Likes: 45</p>
+
+        <div class="comments">
+            <h4>💬 COMMENTS:</h4>
+            <p><b>Jane Smith:</b> Excellent tutorial! The step-by-step approach helped a lot.</p>
+            <p><b>Alex Johnson:</b> Could you add deployment section?</p>
+            <p><b>Sarah Williams:</b> Database integration part was useful!</p>
+        </div>
+    </div>
+</section>
+
+<section class="statistics">
+    <h2>📋 BLOG STATISTICS</h2>
+    <ul>
+        <li>Total Posts: 25</li>
+        <li>Total Comments: 156</li>
+        <li>Categories: 8</li>
+        <li>Most Popular Post: Python for Data Science (2,345 views)</li>
+    </ul>
+</section>
+
+<section class="users">
+    <h2>👥 ACTIVE USERS</h2>
+    <ul>
+        <li>John Doe (15 posts)</li>
+        <li>Jane Smith (8 posts)</li>
+        <li>Mike Brown (5 posts)</li>
+    </ul>
+</section>
+
+<section class="newsletter">
+    <h2>📬 SUBSCRIBE TO NEWSLETTER</h2>
+    <input type="email" placeholder="Enter your email">
+    <button>Subscribe</button>
+</section>
+
+<footer>
+    © 2024 My Personal Blog | About | Contact | Privacy Policy
+</footer>
+
+</body>
+</html>

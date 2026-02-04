@@ -1,0 +1,92 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #d1dff4;
+    color: #333;
+}
+
+.top-bar {
+    background: #2c3e50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.user-actions a {
+    color: #ffd700;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+.search-section {
+    text-align: center;
+    padding: 20px;
+}
+
+.search-section input {
+    padding: 10px;
+    width: 250px;
+}
+
+.search-section button {
+    padding: 10px 15px;
+    background: #3498db;
+    color: white;
+    border: none;
+}
+
+.posts {
+    padding: 20px;
+}
+
+.post-card {
+    background: rgb(234, 240, 213);
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.meta {
+    font-size: 14px;
+    color: gray;
+}
+
+.stats {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.comments {
+    margin-top: 15px;
+    padding: 10px;
+    background:rgb(224, 177, 177);
+    border-left: 4px solid #3498db;
+}
+
+.statistics, .users, .newsletter {
+    padding: 20px;
+    background:rgb(224, 177, 177);
+    margin: 20px;
+    border-radius: 8px;
+}
+
+.newsletter input {
+    padding: 10px;
+    width: 220px;
+}
+
+.newsletter button {
+    padding: 10px 15px;
+    background: green;
+    color: white;
+    border: none;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #2c3e50;
+    color: white;
+    margin-top: 20px;
+}
