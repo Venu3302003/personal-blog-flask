@@ -46,7 +46,7 @@ personal-blog-flask/
 └── README.md
 ⚙️ Installation & Setup
 1️⃣ Clone Repository
-git clone https://github.com/YOUR_USERNAME/personal-blog-flask.git
+git clone https:https://github.com/Venu3302003/personal-blog-flask/tree/main
 cd personal-blog-flask
 2️⃣ Create Virtual Environment
 python -m venv venv
